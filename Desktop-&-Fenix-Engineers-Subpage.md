@@ -1,0 +1,1 @@
+How flexible is this sidebar, eh?
